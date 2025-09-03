@@ -1,0 +1,118 @@
+{
+  "smtp_configs": [
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "dickshitmadhuri@gmail.com",
+      "password": "qpby shox wujx gezq",
+      "from_name": "  1",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true,
+      "subject": "#NAME#",
+      "recipient_file": "C:/Users/abhis/OneDrive/Desktop/source code 2/New folder/rcv.csv"
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  2",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  3",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  4",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  5",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  6",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  7",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  8",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  9",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    },
+    {
+      "server": "smtp.gmail.com",
+      "port": 587,
+      "username": "",
+      "password": "",
+      "from_name": "  10",
+      "daily_limit": 500,
+      "sent_today": 0,
+      "last_reset": "2025-08-28",
+      "enabled": true
+    }
+  ],
+  "rotation_enabled": true,
+  "current_index": 0
+}

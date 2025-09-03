@@ -1,0 +1,8 @@
+{
+  "server": "",
+  "port": 587,
+  "username": "",
+  "password": "",
+  "from_name": "",
+  "tls": true
+}

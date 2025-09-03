@@ -1,0 +1,56 @@
+EC2 Commands to Create Django Superuser
+========================================
+
+You're in the right directory! Now try these commands:
+
+1. First, check what Python version is available:
+   python3 --version
+
+2. If python3 works, create the superuser:
+   python3 manage.py createsuperuser
+
+3. If that doesn't work, try:
+   python3.9 manage.py createsuperuser
+   python3.8 manage.py createsuperuser
+   python3.7 manage.py createsuperuser
+
+4. If none work, check what's installed:
+   which python3
+   ls -la /usr/bin/python*
+   ls -la /usr/local/bin/python*
+
+5. You might need to install Python 3:
+   sudo yum update -y
+   sudo yum install python3 -y
+
+6. Or use the system Python:
+   /usr/bin/python3 manage.py createsuperuser
+
+7. Once you find the right Python command, create superuser:
+   [python_command] manage.py createsuperuser
+
+   Follow the prompts:
+   Username: admin
+   Email: admin@example.com
+   Password: (create a strong password)
+   Password (again): (confirm the password)
+
+8. After creating superuser, test login:
+   - Go to: http://16.170.250.233/admin/login/
+   - Login with the credentials you just created
+   - You should see the Django admin panel
+
+9. Then create regular users:
+   - In admin panel, go to "Users" section
+   - Click "Add User"
+   - Create a test user (e.g., username: test, password: test123)
+
+10. Test regular user login:
+    - Go to: http://16.170.250.233/login/
+    - Login with the test user credentials
+    - AI Mailer Pro should now work!
+
+Common Python paths on EC2:
+- /usr/bin/python3
+- /usr/local/bin/python3
+- /opt/python3/bin/python3

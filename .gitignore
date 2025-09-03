@@ -1,0 +1,62 @@
+# AI Mailer Pro - Git Ignore File
+
+# Large executable files
+*.exe
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large media files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# Installer files
+*.exe
+*.msi
+*.pkg
+
+# Backup files
+*.backup
+*.bak
+*_backup.py
+
+# Test outputs
+test_*.png
+*_enhanced.png
